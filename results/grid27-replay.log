@@ -1,0 +1,6 @@
+Received 6306 of 6306
+Receipts SHA-256 8d0c733a4a861c4a3f046f8940b6e87ffb425488b2ef76559b5a5d0c1b7aca71
+6306 rows, 0 uncovered intervals, 0/24 original gaps remaining, closed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+Uncovered numerator sum 0/2596603165121217948608325927346080094 = 0.000000000% of starting length
+Exact replay of 6306 chosen rows (6306 previously logged)
+PASS 6306 selected exact replays {'four': 323885499, 'steps': 17576214025, 'fork': 8185287530, 'leaf': 2063975115, 'negative': 183357467, 'prior': 111168633, 'records': 513539590, 'reuse': 6325187239, 'tree': 315043457}

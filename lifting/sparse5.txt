@@ -1,0 +1,9 @@
+All 8 three-level singleton masks excluded.
+All 696 nonempty four-level masks with <=3 leaves excluded.
+All first activations at modulus >=8 require >=6 leaves.
+Growth at B=512*16^h, h=0..32: h+1 complete groups and 3 extra levels.
+Exact signed Fourier identity for 273 shifted blocks, B=8..512.
+m=64 N=2 B=16 signed window and integer carries OK
+m=128 N=4 B=16 signed window and integer carries OK
+m=256 N=2 B=64 signed window and integer carries OK
+m=512 N=8 B=32 signed window and integer carries OK

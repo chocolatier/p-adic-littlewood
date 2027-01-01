@@ -1,0 +1,20 @@
+matrix levels checked 2132
+unequal runs 1 <= u < v <= 10 ordered distinct digits <= 64 depth limit 32
+prime 2 run pairs 25 tested 100800 inconclusive 0
+first failing depth counts [(1, 26080), (3, 52080), (4, 22640)]
+last case (u,v,x,y,certificate) (1, 2, 2, 4, (4, 3, (8, 0)))
+prime 3 run pairs 30 tested 120960 inconclusive 0
+first failing depth counts [(1, 68544), (2, 11830), (3, 24542), (4, 2602), (5, 9672), (6, 511), (7, 2198), (8, 165), (9, 609), (10, 31), (11, 173), (12, 3), (13, 52), (15, 13), (16, 1), (17, 10), (19, 4)]
+last case (u,v,x,y,certificate) (2, 8, 41, 16, (19, 7, (774840978, 0)))
+prime 5 run pairs 36 tested 145152 inconclusive 0
+first failing depth counts [(1, 56174), (2, 41365), (3, 33920), (4, 8564), (5, 3574), (6, 960), (7, 394), (8, 119), (9, 52), (10, 13), (11, 10), (12, 4), (13, 3)]
+last case (u,v,x,y,certificate) (2, 4, 1, 12, (13, 9, (976562500, 0)))
+prime 7 run pairs 39 tested 157248 inconclusive 0
+first failing depth counts [(1, 110232), (2, 7882), (3, 32713), (4, 2703), (5, 3014), (6, 206), (7, 398), (8, 15), (9, 66), (10, 4), (11, 12), (13, 2), (17, 1)]
+last case (u,v,x,y,certificate) (8, 10, 50, 4, (17, 8, (99698791708803, 0)))
+prime 11 run pairs 40 tested 161280 inconclusive 0
+first failing depth counts [(1, 135119), (3, 23710), (4, 1032), (5, 1296), (6, 17), (7, 97), (9, 7), (10, 1), (11, 1)]
+last case (u,v,x,y,certificate) (4, 8, 39, 43, (11, 8, (207499396808, 0)))
+prime 13 run pairs 41 tested 165312 inconclusive 0
+first failing depth counts [(1, 124722), (2, 13865), (3, 22193), (4, 3334), (5, 928), (6, 190), (7, 50), (8, 22), (9, 4), (10, 3), (15, 1)]
+last case (u,v,x,y,certificate) (4, 10, 46, 53, (15, 14, (31499011085594312, 0)))

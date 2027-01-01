@@ -1,0 +1,13 @@
+shift=121 width=600 period=4096 bound=1/21696637
+  shift 121 convergent 265 next 21696637 inverse score 21696637.40954357
+  shift 124 convergent 255 next 173572 inverse score 173573.09927635
+  shift 128 convergent 263 next 277 inverse score 277.71695884
+  shift 130 convergent 279 next 10 inverse score 11.10867835
+  shift 131 convergent 269 next 1 inverse score 2.22173567
+  193 digits, 202 columns, carries 98..128, nonzero mod 5 154
+shift=24395 width=2048 period=65536 bound=1/2933279097
+  shift 24395 convergent 1289 next 2933279096 inverse score 2933279097.01516628
+  shift 24397 convergent 1347 next 117331163 inverse score 117331163.88060664
+  shift 24408 convergent 1239 next 1 inverse score 2.40294224
+  957 digits, 969 columns, carries 571..618, nonzero mod 5 763
+  A length-963 recurrence and its five translates exclude any one-column representation.

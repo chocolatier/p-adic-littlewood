@@ -1,0 +1,4 @@
+C,branch,level,raw_vertices,raw_edges,cuts,vertices,edges,cycles,branches,kept,projected_vertices,projected_edges,seconds,part,estimate_bytes
+17,0,15,352,352,0,352,350,10,0,304,304,304,12.3694,1,1183996480
+17,0,16,240,240,0,240,240,8,0,240,240,240,12.4038,1,14756716
+17,0,17,0,0,0,0,0,0,0,0,0,0,12.4897,1,32289868

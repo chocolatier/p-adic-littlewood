@@ -1,0 +1,16 @@
+B 32 u 16 common divisor 1 reverse length 173 middle indices 86 129 histogram {0: 32, 1: 9, 2: 3}
+reverse index 90 next 1 Q digits 62 valuation 2 used 2 s 110 d digits 203 inverse greater than 50
+B 64 u 32 common divisor 1 reverse length 380 middle indices 173 268 histogram {0: 79, 1: 15, 2: 2}
+reverse index 209 next 1 Q digits 140 valuation 2 used 2 s 222 d digits 425 inverse greater than 36
+B 128 u 64 common divisor 1 reverse length 663 middle indices 277 446 histogram {0: 139, 1: 28, 2: 3}
+reverse index 299 next 3 Q digits 244 valuation 2 used 2 s 446 d digits 817 inverse greater than 108
+B 256 u 128 common divisor 1 reverse length 1379 middle indices 608 946 histogram {0: 281, 1: 45, 2: 11, 3: 1, 4: 1}
+reverse index 665 next 1 Q digits 491 valuation 4 used 4 s 892 d digits 1640 inverse greater than 924
+B 512 u 256 common divisor 1 reverse length 2727 middle indices 1220 1893 histogram {0: 556, 1: 93, 2: 18, 3: 6, 4: 1}
+reverse index 1445 next 29 Q digits 1053 valuation 4 used 4 s 1788 d digits 3354 inverse greater than 18812
+B 1024 u 512 common divisor 1 reverse length 5600 middle indices 2485 3883 histogram {0: 1164, 1: 189, 2: 35, 3: 8, 4: 3}
+reverse index 3067 next 1 Q digits 2219 valuation 4 used 4 s 3580 d digits 6824 inverse greater than 1047
+B 2048 u 1024 common divisor 13 reverse length 11044 middle indices 4881 7634 histogram {0: 2285, 1: 384, 2: 63, 3: 21, 5: 1}
+reverse index 5692 next 5 Q digits 4179 valuation 5 used 5 s 7163 d digits 13394 inverse greater than 18483
+B 4096 u 2048 common divisor 1 reverse length 22203 middle indices 9797 15277 histogram {0: 4606, 1: 706, 2: 137, 3: 24, 4: 7, 5: 1}
+reverse index 11704 next 1 Q digits 8592 valuation 5 used 5 s 14331 d digits 27021 inverse greater than 4513

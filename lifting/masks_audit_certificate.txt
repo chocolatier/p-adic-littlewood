@@ -1,0 +1,24 @@
+0DD* depth four, below ten: none, cost ten and nullity two: [1024, 960, 144, 96, 0, 0]
+1DD* depth four, below ten: none, cost ten and nullity two: [1024, 960, 144, 96, 0, 0]
+  19 states,   133 moves
+  27 states,   224 moves
+  42 states,   351 moves
+  88 states,   758 moves
+ 176 states,  1544 moves
+ 432 states,  3440 moves
+ 640 states,  4325 moves
+ 689 states,  4629 moves
+ 690 states,  4634 moves
+ 705 states,  4734 moves
+1145 states,  8512 moves
+minimum F64/F63 = 1240420964/764818675 >= 8109/5000
+alpha ~ 1.43349462722, beta ~ 0.41093166544
+q = 0 through 12
+occupied first [6, 10, 14, 20, 34, 58, 92, 150, 238, 384, 624, 1000, 1644]
+occupied early [12, 22, 36, 56, 94, 144, 240, 384, 620, 1024, 1664, 2656, 4360]
+cone first [8, 10, 16, 24, 39, 64, 104, 167, 275, 444, 712, 1156, 1881]
+cone early [15, 24, 40, 64, 105, 172, 272, 440, 722, 1168, 1908, 3092, 4972]
+cone DD* lower bounds [7, 9]
+finest first [10, 11, 18, 26, 39, 64, 108, 177, 282, 462, 744, 1194, 1933]
+finest early [15, 24, 40, 68, 109, 176, 288, 456, 738, 1200, 1964, 3200, 5176]
+finest DD* lower bounds [8, 10]

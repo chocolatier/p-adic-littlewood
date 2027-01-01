@@ -1,0 +1,24 @@
+Independent ordered check: 34 states, all 256 bottom layers, depths 2 through 40.
+Exact eigenvector: 123 transition comparisons, 30 equalities, all 13 minima attained.
+Depth    0AA  0AB  0BB  0CC  0CD  0DD  1AC  1AD  1BC  1BD  1CC  1CD  1DD
+    2      0    2    4    2    3    4    1    2    3    4    2    3    4
+    3      0    4    4    4    3    4    2    4    3    4    4    3    4
+    4      0    4    6    5    5    6    4    4    5    6    5    5    6
+    5      0    6   10    8    9   10    4    6    9   10    8    9   10
+    6      0   10   16   12   12   16    6   10   12   16   12   12   16
+    7      0   16   24   18   18   24   10   16   18   24   18   18   24
+    8      0   24   36   28   28   36   16   24   28   36   28   28   36
+    9      0   36   56   44   44   56   24   36   44   56   44   44   56
+   10      0   56   88   68   68   88   36   56   68   88   68   68   88
+q     first H_q   active A_(q+7)    J   max terms   exponent divisor
+0             6               10    32           5                 65
+1             8               16    64           7                129
+2            10               24   128           9                257
+3            16               36   256          15                513
+4            26               56   512          25               1025
+5            40               88  1024          39               2049
+6            60              136  2048          59               4097
+7            92              208  4096          91               8193
+8           144              320  8192         143              16385
+At q=8: 144 first-activation leaves, 320 early leaves at B=512*256, 496 at B=1024*256.
+Approximate exponents: lambda=1.543689012692, alpha=1.596469527603, beta=0.385138353972.

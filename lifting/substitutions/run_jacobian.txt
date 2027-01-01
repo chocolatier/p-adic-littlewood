@@ -1,0 +1,4 @@
+q=3, ring=4: 160 cases, 0 double involutions excluded, 80 positive ratios all force u=v with incompatible residues.
+q=3, ring=5: 224 cases, 0 double involutions excluded, 112 positive ratios all force u=v with incompatible residues.
+q=4, ring=4: 320 cases, 40 double involutions excluded, 112 positive ratios all force u=v with incompatible residues.
+q=5, ring=5: 1792 cases, 0 double involutions excluded, 576 positive ratios all force u=v with incompatible residues.

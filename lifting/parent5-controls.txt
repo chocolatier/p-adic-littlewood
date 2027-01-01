@@ -1,0 +1,24 @@
+B 32 u 16 eligible 15 counts {0: 11, 1: 4}
+chosen index 65 rotated next 4
+t 17 shift 111 real parent shift 112 d digits 215 error window 216 gain 1 real inverse floor 22
+B 64 u 32 eligible 33 counts {0: 26, 1: 6, 2: 1}
+chosen index 151 rotated next 3
+t 34 shift 222 real parent shift 224 d digits 435 error window 437 gain 2 real inverse floor 83
+B 128 u 64 eligible 56 counts {0: 47, 1: 8, 2: 1}
+chosen index 277 rotated next 2
+t 66 shift 446 real parent shift 448 d digits 883 error window 885 gain 2 real inverse floor 84
+B 256 u 128 eligible 125 counts {0: 102, 1: 18, 2: 5}
+chosen index 655 rotated next 2
+t 130 shift 894 real parent shift 896 d digits 1689 error window 1691 gain 2 real inverse floor 80
+B 512 u 256 eligible 219 counts {0: 186, 1: 25, 2: 7, 3: 1}
+chosen index 876 rotated next 4
+t 259 shift 1789 real parent shift 1792 d digits 3676 error window 3679 gain 3 real inverse floor 604
+B 1024 u 512 eligible 536 counts {0: 447, 1: 70, 2: 15, 3: 3, 4: 1}
+chosen index 2052 rotated next 1
+t 516 shift 3580 real parent shift 3584 d digits 7165 error window 7168 gain 4 real inverse floor 1423
+B 2048 u 1024 eligible 966 counts {0: 798, 1: 140, 2: 21, 3: 6, 5: 1}
+chosen index 5352 rotated next 5
+t 1029 shift 7163 real parent shift 7168 d digits 13394 error window 13399 gain 5 real inverse floor 18483
+B 4096 u 2048 eligible 1879 counts {0: 1575, 1: 244, 2: 47, 3: 10, 4: 3}
+chosen index 10307 rotated next 2
+t 2052 shift 14332 real parent shift 14336 d digits 27164 error window 27167 gain 4 real inverse floor 1790

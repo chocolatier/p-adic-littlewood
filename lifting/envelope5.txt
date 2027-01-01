@@ -1,0 +1,13 @@
+Prefix classes 4088 convergents 1073640
+s=121 length=193 floor(1/score)=21696637 multiples=[1, 2, 3, 4]
+s=122 length=193 floor(1/score)=4339327 multiples=[1, 2, 3, 4]
+s=123 length=193 floor(1/score)=867865 multiples=[1, 2]
+s=124 length=193 floor(1/score)=173573 multiples=[1]
+s=2271 length=161 floor(1/score)=142962 multiples=[1]
+m=0 shift=121 first different absolute digit=1024
+m=1 shift=4217 first different absolute digit=4096
+m=2 shift=36985 first different absolute digit=28672
+m=3 shift=299129 first different absolute digit=225280
+m=4 shift=2396281 first different absolute digit=1798144
+m=5 shift=19173497 first different absolute digit=14381056
+m=6 shift=153391225 first different absolute digit=115044352

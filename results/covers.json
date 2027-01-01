@@ -1,0 +1,92 @@
+[
+  {
+    "p": 3,
+    "E": 20,
+    "steps": 54413788,
+    "descent": 12186573,
+    "approx": 42227215,
+    "sha256": "5ddb409fabf7e5cc759f948d75e9584e133f68b2e2a4fe677f62535e59fc3a11",
+    "bytes": 168056078
+  },
+  {
+    "p": 5,
+    "E": 17,
+    "steps": 14920378,
+    "descent": 3119234,
+    "approx": 11801144,
+    "sha256": "ac00381a486a4ce15d9039b7c89e1c57f3eeada5d1dbdd6f7c2466b7cc8119dc",
+    "bytes": 44870189
+  },
+  {
+    "p": 7,
+    "E": 16,
+    "steps": 17763769,
+    "descent": 3691597,
+    "approx": 14072172,
+    "sha256": "b4a655b6f456dd5eb4bb085a2b7bac9981863d6af368a176ea5fb3ec242348a7",
+    "bytes": 53322112
+  },
+  {
+    "p": 11,
+    "E": 14,
+    "steps": 21651402,
+    "descent": 4124701,
+    "approx": 17526701,
+    "sha256": "6c9597503c8fb41045ef23deb94756daf33931b25c5dc9b5a4c1eac137bbd912",
+    "bytes": 66173087
+  },
+  {
+    "p": 13,
+    "E": 13,
+    "steps": 8660199,
+    "descent": 1592823,
+    "approx": 7067376,
+    "sha256": "113a92802111e856972bb29720910042cd2b36fc289713b6bea7840fa3998f0f",
+    "bytes": 25893357
+  },
+  {
+    "p": 17,
+    "E": 13,
+    "steps": 28656848,
+    "descent": 4855855,
+    "approx": 23800993,
+    "sha256": "966cf014f4df79f40233a1934fef6fcf7348615761ebd99e3b216783ff00f7b5",
+    "bytes": 89128501
+  },
+  {
+    "p": 19,
+    "E": 13,
+    "steps": 46740640,
+    "descent": 8061599,
+    "approx": 38679041,
+    "sha256": "b35ded1a5668a6b57dbc5f71a3e9980002d5782d2d97a4f75d46d0a293c5359d",
+    "bytes": 147351764
+  },
+  {
+    "p": 23,
+    "E": 12,
+    "steps": 19604432,
+    "descent": 3673486,
+    "approx": 15930946,
+    "sha256": "a4319bf19786ddb30eed3e87324989bd174f03203fcdf18a47c7cbdecdcdcbce",
+    "bytes": 59796255
+  },
+  {
+    "p": 29,
+    "E": 11,
+    "steps": 20029604,
+    "descent": 3665379,
+    "approx": 16364225,
+    "sha256": "b6d8d627561c59549e1075df3f03ab08d4c5dfbda9de0ebafd19874767559817",
+    "bytes": 61191159
+  },
+  {
+    "p": 31,
+    "E": 11,
+    "steps": 39697511,
+    "descent": 7103259,
+    "approx": 32594252,
+    "sha256": "9a23091ff7db6d87bddab3342ab6f3fd5d17166e97bdc9afe3b89c96d79e29c5",
+    "bytes": 124255208
+  }
+]

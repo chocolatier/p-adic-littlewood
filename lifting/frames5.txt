@@ -1,0 +1,21 @@
+Past a(-1), a(-2), ... before the hole. Exact Gauss reduction.
+nmax 32768 max period 512 check every step False
+n=     1 norm-inverse floor        5 at      1   product-inverse lower         51 at      1, A=0
+n=     2 norm-inverse floor       25 at      2   product-inverse lower        258 at      2, A=0
+n=     4 norm-inverse floor       25 at      2   product-inverse lower        258 at      2, A=0
+n=     8 norm-inverse floor       25 at      2   product-inverse lower        258 at      2, A=0
+n=    16 norm-inverse floor       25 at      2   product-inverse lower        258 at      2, A=0
+n=    32 norm-inverse floor       25 at      2   product-inverse lower        258 at      2, A=0
+n=    64 norm-inverse floor     1302 at     59   product-inverse lower       3535 at     59, A=0
+n=   128 norm-inverse floor     1906 at    112   product-inverse lower      49308 at    112, A=0
+n=   256 norm-inverse floor     1906 at    112   product-inverse lower      49308 at    112, A=0
+n=   512 norm-inverse floor     1906 at    112   product-inverse lower      49308 at    112, A=0
+n=  1024 norm-inverse floor     1906 at    112   product-inverse lower      49308 at    112, A=0
+n=  2048 norm-inverse floor     1906 at    112   product-inverse lower      49308 at    112, A=0
+n=  4096 norm-inverse floor   130841 at   2846   product-inverse lower     238559 at   2846, A=0
+n=  8192 norm-inverse floor   130841 at   2846   product-inverse lower     238559 at   2846, A=0
+n= 16384 norm-inverse floor   130841 at   2846   product-inverse lower     238559 at   2846, A=0
+n= 32768 norm-inverse floor   130841 at   2846   product-inverse lower     729979 at  27988, A=3
+Certified inverse > 729979 at n=27988, A=3, d bits=32489, c bits=32488
+distinct transitions 29 five most common [((0, -5, 1, 0), 2597), ((1, 3, -1, 2), 1990), ((2, -3, 1, 1), 1932), ((-2, -3, 1, -1), 1930), ((1, -3, 1, 2), 1919)]
+maximal tested power (exponent, starting depth, period) (5, 16022, 1)

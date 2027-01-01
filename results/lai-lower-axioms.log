@@ -1,0 +1,2 @@
+'PadicLittlewood.LaiFive.lower_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PadicLittlewood.LaiFive.liminf87968' depends on axioms: [propext, Classical.choice, Quot.sound]

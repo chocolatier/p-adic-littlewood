@@ -1,0 +1,9 @@
+B 32 t 7 digits of modulus 133
+index next 79 21696637 digits of r,z,d 61 66 193
+gains 5 5 reduced inverse floor 21696637 actual inverse floor 21696637
+B 8192 t 3800 digits of modulus 36563
+index next 21012 491695192 digits of r,z,d 15356 21202 53969
+gains 3798 3798 reduced inverse floor 491695192 actual inverse floor 491695192
+B 131072 t 69059 digits of modulus 593340
+index next 281112 1244398355341 digits of r,z,d 207355 385976 910263
+gains 69057 69057 reduced inverse floor 1244398355342 actual inverse floor 1244398355342

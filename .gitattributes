@@ -1,0 +1,4 @@
+# Preserve the bytes covered by the published digests on every platform.
+* -text
+*.zip binary
+*.xz binary

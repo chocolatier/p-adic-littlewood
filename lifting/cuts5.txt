@@ -1,0 +1,12 @@
+b 5 common denominators in bits, six exact cut pairs 305 305 301 301 303 305
+b 6 common denominators in bits, six exact cut pairs 600 602 597 602 598 601
+b 7 common denominators in bits, six exact cut pairs 1192 1197 1195 1195 1193 1197
+b 8 common denominators in bits, six exact cut pairs 2376 2385 2382 2376 2383 2384
+b 9 common denominators in bits, six exact cut pairs 4756 4761 4763 4758 4759 4763
+fixed shifts, 85 full column ranks at r=2, g=1
+fixed shifts, 297 full column ranks at r=3, g=5
+r=2, g=1, first rotation -2 all 9 second rotations x 175 boxes passed
+r=2, g=1, first rotation -1 all 9 second rotations x 175 boxes passed
+r=2, g=1, first rotation 0 all 9 second rotations x 175 boxes passed
+r=2, g=1, first rotation 1 all 9 second rotations x 175 boxes passed
+r=2, g=1, first rotation 2 all 9 second rotations x 175 boxes passed

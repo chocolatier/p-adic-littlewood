@@ -1,0 +1,4 @@
+C=17 h=13 part=0 lengths=[160, 165] contexts=325 failed_lift_offsets=[]
+C=17 h=14 part=0 lengths=[2022, 970] contexts=3034 failed_lift_offsets=[]
+C=17 h=14 part=0 lengths=[3910, 4447] contexts=8357 failed_lift_offsets=[]
+C=17 h=16 part=1 lengths=[30] contexts=30 failed_lift_offsets=[5, 0, 5, 0, 5, 0, 5, 0]

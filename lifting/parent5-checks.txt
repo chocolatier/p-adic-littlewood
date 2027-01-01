@@ -1,0 +1,7 @@
+B 4 {'capped': 7, 'cuts': 7, 'middle': 2, 'nonfinal': 328, 'quotient': 9, 'real checks': 3, 'reverse': 12, 'strong': 1}
+B 8 {'capped': 7, 'converse': 2, 'cuts': 11, 'middle': 11, 'nonfinal': 996, 'quotient': 42, 'real checks': 16, 'reverse': 50, 'strong': 5}
+B 16 {'capped': 16, 'converse': 13, 'cuts': 19, 'middle': 59, 'nonfinal': 3463, 'quotient': 180, 'real checks': 84, 'reverse': 222, 'strong': 25}
+B 32 {'capped': 33, 'converse': 49, 'cuts': 35, 'middle': 216, 'nonfinal': 12416, 'quotient': 713, 'real checks': 303, 'reverse': 879, 'strong': 87}
+B 64 {'capped': 72, 'converse': 204, 'cuts': 67, 'middle': 923, 'nonfinal': 49241, 'quotient': 2960, 'real checks': 1348, 'reverse': 3716, 'strong': 425}
+B 128 {'capped': 139, 'converse': 817, 'cuts': 131, 'middle': 3700, 'nonfinal': 192451, 'quotient': 11766, 'real checks': 5484, 'reverse': 14673, 'strong': 1784}
+Total {'capped': 274, 'converse': 1085, 'cuts': 270, 'middle': 4911, 'nonfinal': 258895, 'quotient': 15670, 'real checks': 7238, 'reverse': 19552, 'strong': 2327}

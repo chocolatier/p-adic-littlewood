@@ -1,0 +1,39 @@
+raw 5 {1: 1, 2: 2, 3: 534}
+  up to two [((135, 1),), ((79, 3), (115, 3)), ((123, 4), (191, 3))]
+raw 25 {3: 42, 2: 1}
+  up to two [((103, 10), (135, 16))]
+raw 125 {3: 5}
+  ((7, 50), (103, 35), (135, 116))
+  ((103, 60), (119, 25), (135, 66))
+  ((103, 60), (135, 66), (187, 75))
+  ((103, 110), (135, 66), (143, 25))
+  ((119, 55), (135, 41), (143, 70))
+raw 625 {3: 1}
+  ((7, 175), (103, 35), (135, 616))
+carry 5 {1: 1, 2: 2, 3: 534}
+  up to two [((135, 4),), ((79, 2), (115, 2)), ((123, 1), (191, 2))]
+carry 25 {}
+carry 125 {}
+carry 625 {}
+Projected single positions off grid: none. On grid: 135. No mod-25 singleton.
+Late 192-row determinants modulo 7: 6, 4
+Exact rational carries, gcd, all valuations and support rank verified.
+k=  1 raw-support=1 carry-support=  1 max|C|/5^k=39.0000
+k=  2 raw-support=2 carry-support=  4 max|C|/5^k=11.0000
+k=  3 raw-support=3 carry-support=  8 max|C|/5^k=13.2800
+k=  4 raw-support=3 carry-support= 12 max|C|/5^k=13.2800
+k=  5 raw-support=3 carry-support= 16 max|C|/5^k=12.0000
+k=  6 raw-support=3 carry-support= 20 max|C|/5^k=12.0000
+k=  7 raw-support=3 carry-support= 24 max|C|/5^k=12.0000
+k=  8 raw-support=3 carry-support= 27 max|C|/5^k=12.0000
+k= 16 raw-support=3 carry-support= 51 max|C|/5^k=11.0000
+k= 32 raw-support=3 carry-support= 99 max|C|/5^k=12.0000
+k= 64 raw-support=3 carry-support=164 max|C|/5^k=10.2330
+k= 96 raw-support=3 carry-support=200 max|C|/5^k=17.9577
+k= 97 raw-support=3 carry-support=201 max|C|/5^k=17.9577
+k= 98 raw-support=3 carry-support=202 max|C|/5^k=17.9577
+k=128 raw-support=3 carry-support=202 max|C|/5^k=11.2829
+k=192 raw-support=3 carry-support=202 max|C|/5^k=12.0865
+k=256 raw-support=3 carry-support=202 max|C|/5^k=19.6448
+r*=64374270978868064501592072008224019265521458773576099532072914294800, v5(r*)=2, v5(r*/25+d)=5
+Cofactor and last-block identities checked at B=1,2,...,1024 dyadic.

@@ -1,0 +1,10 @@
+PASS 6306 selected paths, 18918 artifact hashes, ledger SHA-256 7fa4404a33058ad7e6f6212d3b62cf888f6812fcf6d6ee263270ed3ab92ec4a6
+  .work/fork27-fill/CheckedGrid27  408
+  .work/fork27-tree/CheckedGrid27  2405
+  .work/fork27/CheckedGrid27  3493
+After Lean import, identical artifact map and hashes. Selected from 31 rebuilt modules: 30
+Bfa9f2d6267455aeb150c23e3 .work/fork27/CheckedGrid27
+B2fd06c8b495a46e6ef24a8d9 .work/fork27/CheckedGrid27
+Redundant rebuilt input B93dfba746734746367fb520c
+PASS bound 6306 native and the three standard dependencies
+PASS expanded 6306 native and the three standard dependencies

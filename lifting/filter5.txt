@@ -1,0 +1,10 @@
+hole 1 mod 4, value 2, 201228297 unit minors
+hole 1 mod 4, value 3, 201228297 unit minors
+hole 2 mod 4, value 0, 201228297 unit minors
+hole 2 mod 4, value 2, 201228297 unit minors
+hole 2 mod 4, value 3, 201228297 unit minors
+hole 3 mod 4, value 0, 201228297 unit minors
+hole 0 mod 4, value 0, 201228297 unit minors
+hole 0 mod 4, value 2, 201228297 unit minors
+hole 0 mod 4, value 3, 201228297 unit minors
+All shifts, degrees 4 through 8192. 1811054673 unit minors checked.

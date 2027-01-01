@@ -1,0 +1,27 @@
+2 {'runs': 1, 'kept': 1, 'skipped': 0, 'cycles': 1, 'branches': 1}
+3 {'runs': 3, 'kept': 3, 'skipped': 0, 'cycles': 3, 'branches': 3}
+4 {'runs': 5, 'kept': 5, 'skipped': 0, 'cycles': 5, 'branches': 5}
+5 {'runs': 8, 'kept': 8, 'skipped': 0, 'cycles': 8, 'branches': 8}
+6 {'runs': 14, 'kept': 14, 'skipped': 14, 'cycles': 0, 'branches': 0}
+7 {'runs': 26, 'kept': 26, 'skipped': 26, 'cycles': 0, 'branches': 0}
+8 {'runs': 50, 'kept': 50, 'skipped': 50, 'cycles': 0, 'branches': 0}
+9 {'runs': 98, 'kept': 98, 'skipped': 98, 'cycles': 0, 'branches': 0}
+10 {'runs': 194, 'kept': 194, 'skipped': 194, 'cycles': 0, 'branches': 0}
+11 {'runs': 386, 'kept': 184, 'skipped': 0, 'cycles': 6006, 'branches': 0}
+12 {'runs': 367, 'kept': 42, 'skipped': 0, 'cycles': 470, 'branches': 0}
+13 {'runs': 83, 'kept': 2, 'skipped': 0, 'cycles': 40, 'branches': 0}
+14 {'runs': 4, 'kept': 4, 'skipped': 0, 'cycles': 72, 'branches': 0}
+15 {'runs': 8, 'kept': 0, 'skipped': 0, 'cycles': 0, 'branches': 0}
+total 1247 peak estimate 453086262
+peak refined vertices 6411530 edges 6867336
+counts SHA-256 d071ccba62a8ab1541d67ac557807e41dbe53fece6d1b229d30b6f6ac165c350
+cap 8 cycles {2: (1, 1), 3: (12, 8), 4: (48, 8), 5: (0, 0)}
+cap 8 branch {2: (1, 1), 3: (12, 8), 4: (16, 8), 5: (0, 0)}
+cap 9 cycles {2: (1, 1), 3: (8, 8), 4: (48, 8), 5: (0, 0)}
+cap 9 branch {2: (1, 1), 3: (8, 8), 4: (48, 8), 5: (0, 0)}
+cap 10 cycles {2: (1, 1), 3: (14, 6), 4: (43, 15), 5: (360, 16), 6: (0, 0)}
+cap 10 branch {2: (1, 1), 3: (14, 6), 4: (35, 15), 5: (296, 16), 6: (0, 0)}
+cap 11 cycles {2: (1, 1), 3: (4, 4), 4: (12, 8), 5: (54, 22), 6: (54, 10), 7: (8, 0), 8: (0, 0)}
+cap 11 branch {2: (1, 1), 3: (4, 4), 4: (12, 8), 5: (54, 22), 6: (54, 10), 7: (8, 0)}
+cap 12 cycles {2: (1, 1), 3: (4, 4), 4: (7, 7), 5: (20, 16), 6: (32, 32), 7: (8, 0), 8: (0, 0)}
+cap 12 branch {2: (1, 1), 3: (4, 4), 4: (7, 7), 5: (20, 16), 6: (32, 32), 7: (8, 0)}

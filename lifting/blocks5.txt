@@ -1,0 +1,33 @@
+digits 0 1 preperiod 2 period 6 group orders starting at level 1 120 120 120 120 120 120 120
+digits 0 2 preperiod 2 period 6 group orders starting at level 1 120 120 120 120 120 120 120
+digits 0 3 preperiod 2 period 6 group orders starting at level 1 120 120 120 120 120 120 120
+digits 0 4 preperiod 2 period 6 group orders starting at level 1 120 120 120 120 120 120 120
+digits 1 3 miss mod 5 [3]
+digits 1 4 preperiod 1 period 6 group orders starting at level 1 120 120 120 120 120 120
+digits 2 3 preperiod 1 period 6 group orders starting at level 1 120 120 120 120 120 120
+digits 2 4 miss mod 5 [2]
+base 1 2 full 4 [(6, 7), (11, 2), (21, 7), (21, 22)]
+base 1 2 hole125 3 [(1, 12), (6, 22), (11, 7)]
+base 1 2 hole25 18 
+base 3 4 full 4 [(3, 4), (18, 4), (18, 19), (23, 14)]
+base 3 4 hole125 3 [(3, 19), (13, 24), (18, 14)]
+base 3 4 hole25 18 
+universal unordered pairs mod 25 including the diagonal 158 of 325
+1,2 missing at level 2 [7, 18]
+standard 1,2 depth 1 first index 5 length 8
+standard 1,2 depth 2 first index 10 length 89
+standard 1,2 depth 3 first index 18 length 4181
+standard 1,2 depth 4 first index 21 length 17711
+standard 1,2 depth 5 first index 23 length 46368
+Thue-Morse 3 4 depth 1 first joint level 3
+Thue-Morse 3 4 depth 2 first joint level 6
+Thue-Morse 3 4 depth 3 first joint level 10
+Thue-Morse 3 4 depth 4 first joint level 13
+Thue-Morse 5 2 depth 1 first joint level 5
+Thue-Morse 5 2 depth 2 first joint level 7
+Thue-Morse 5 2 depth 3 first joint level 10
+Thue-Morse 5 2 depth 4 first joint level 12
+Thue-Morse 1 4 depth 1 first joint level 4
+Thue-Morse 1 4 depth 2 first joint level 8
+Thue-Morse 1 4 depth 3 first joint level 10
+Thue-Morse 1 4 depth 4 first joint level 13

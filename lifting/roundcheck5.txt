@@ -1,0 +1,8 @@
+coarse length-20 factors 156
+l=4 rank 1 nonzero first minor and first unit, max height 1
+l=5 rank 2 nonzero first minor and first unit, max height 3
+l=6 rank 3 nonzero first minor and first unit, max height 10
+l=7 rank 4 nonzero first minor and first unit, max height 51
+l=8 rank 5 nonzero first minor and first unit, max height 289
+l=9 rank 6 nonzero first minor and first unit, max height 1139
+49 lengths: independent exact rounding, cyclic rows, means, disjoint digit supports, arbitrary lift congruences passed

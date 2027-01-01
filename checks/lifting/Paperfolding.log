@@ -1,0 +1,2 @@
+'PadicLittlewood.Lifting.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PadicLittlewood.Lifting.fold_lowerLimit' depends on axioms: [propext, Classical.choice, Quot.sound]

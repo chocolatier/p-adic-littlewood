@@ -1,0 +1,3 @@
+5-adic minor identities 220 largest tested common divisor 4^136
+real minor identities 220 largest tested common divisor 4^136
+All integer row and minor checks passed.

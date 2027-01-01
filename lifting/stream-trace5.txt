@@ -1,0 +1,12 @@
+65536 43092 179970 947 12 0 87968 132586 265224 2097152 231470270276 double
+L=132585 M=132602 sign=+1 s+r=87983 r=15 real next=6
+left residue after r steps=4, preceding digit=3, next test=1
+  ordinary     m=     5 max|q|=      4 C=    82373..    82996 weights 105942 106054 106054
+  q sum 264611 raw range 329262 332359
+  signed       m=     1 max|q|=      5 C=      -16..       17 weights 0 0 0
+  signed raw range -80 86
+  B 32768 P [1] unscaled raw pulses [(75872, -1), (108640, 3)]
+  template     m=     5 max|q|=     25 C=      -85..       80 weights 2 2 2
+  template     m=    25 max|q|=    125 C=     -475..      425 weights 2 2 5
+  template     m=   125 max|q|=    625 C=    -2125..     2000 weights 2 2 8
+  template     m= 78125 max|q|= 390625 C= -1093750..  1171875 weights 2 2 20

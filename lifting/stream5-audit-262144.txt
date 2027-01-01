@@ -1,0 +1,5 @@
+N cut index next back forward shift digits width period inverse_floor checks
+262144 69056 1235648 9955186842 3 0 455229 910263 1820578 16777216 1244398355342 double
+262144 225488 119224 5356299434 2 0 298798 87391 174834 1048576 133907485871 double
+hits 2 distinct vectors 2 positive floors 2 best inverse floor 1244398355342
+inverse above 100000000000 hits 2 distinct vectors 2

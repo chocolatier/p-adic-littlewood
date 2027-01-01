@@ -1,0 +1,5 @@
+p=5, half lengths 1..13, one-digit codings from 1..4
+8191 words, 8163 pass independently of coding
+28 remaining words, 168 unordered tests
+  PASS using residues modulo 5^1: 168
+Inconclusive: 0

@@ -1,0 +1,28 @@
+Regular odd-base witnesses, exact gcd and score enclosures: 90
+Instruction table controls: 128. Generalized witnesses: 193
+Signed and binary carry histograms, raw columns, periods and recurrence bounds: 192
+p=3 N=64 signed and binary (carry, count): [(-12, 16), (-4, 48), (4, 48), (12, 16)] [(24, 16), (28, 48), (32, 48), (36, 16)]
+Root sums for primes below 300: 61. Coprime masks: 237. Modified-word witnesses: 45
+Stationary higher-order blocks, rotations, forced mismatches and residues: 768
+Exhaustive six-letter comparisons with direct search and interval endpoints: 1522
+Returns of the full factors used in the cutoff bounds: 388
+All finite checks passed.
+Window and small-matrix controls passed.
+h= 4   degree <=  96   all shifts   windows= 1979   max surplus= 2 <  3   full column rank mod 1000003
+h= 8   degree <=  96   all shifts   windows= 3385   max surplus= 6 <  7   full column rank mod 1000003
+h=16   degree <=  96   all shifts   windows= 5815   max surplus=14 < 15   full column rank mod 1000003
+h=32   degree <=  96   all shifts   windows=10293   max surplus=30 < 31   full column rank mod 1000003
+Least nonnegative base 5
+  shift=121 width=600 return step=4096
+  d=162503506167464227486220511740381383536470805608206419478212490133317007579273940105657651475030301304304417355162995619972264354543833
+  center=98287287707792772499930643474255609619527050703294056901452480610084675013341285514169317211973853657747138668862921612087100913928812
+  strict upper bound 1/21696637
+  multiplier digits=193 nonzero raw columns=154/202
+  carry range [98, 128]
+Signed base 5
+  shift=6052 width=800 return step=32768
+  d=8038629776193723629677396111882706135451455392753996045138521110361109519288221704825514623334158400426520082293781621894210925940305003778115257553202003807327101426968640173878975251614718191637665919497845845765922158596131437088275900925091166918167293686369901393299
+  center=-3237067963194609567501184315843053320984676210944825718165827344631861522175293979367232097556742111366717590977644059824060201004398359903458435535970015347637189953562997957090170762762424468937309899707776259130401086682667375167312379275704124871897796666314322089386
+  strict upper bound 1/728875
+  multiplier digits=388 nonzero raw columns=309/395
+  carry range [-22, 32]

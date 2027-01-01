@@ -1,0 +1,16 @@
+The required nilpotence primes for 2, 3, 5, 7, 17 are 2 and 3.
+p=5, M=((6, 6), (6, 12)), det=36, rank(M^r mod p)=2
+  primitive=True, fixed starts=['a', 'b'], pair components=1, failed nilpotence primes=[], prime allowed=True
+  PASS subject to a nonerasing, non-eventually-periodic coding.
+p=5, M=((6, 6), (6, 36)), det=180, rank(M^r mod p)=1
+  primitive=True, fixed starts=['a', 'b'], pair components=1, failed nilpotence primes=[], prime allowed=True
+  PASS subject to a nonerasing, non-eventually-periodic coding.
+p=5, M=((12, 6, 6), (6, 12, 6), (6, 6, 54)), det=5400, rank(M^r mod p)=2
+  primitive=True, fixed starts=['a', 'b', 'c'], pair components=1, failed nilpotence primes=[], prime allowed=True
+  PASS subject to a nonerasing, non-eventually-periodic coding.
+Positive 2-by-2 matrices with entries 1..12 at p=5:
+  514 pass, counts by stable rank 0,1,2 = [0, 82, 432].
+  484 passing matrices have irrational Perron root.
+p=5, M=((1, 5), (7, 5)), det=-30, rank(M^r mod p)=1
+  primitive=True, fixed starts=['a', 'b'], pair components=1, failed nilpotence primes=[], prime allowed=True
+  PASS subject to a nonerasing, non-eventually-periodic coding.

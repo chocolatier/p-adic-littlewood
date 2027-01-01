@@ -1,0 +1,19 @@
+Hermite-Pade coefficient determinant for n=64 mod 5 is 3
+degree 59 leading coefficient 377914689285965905463067/461723933186308538686442354 mod 5 3
+degree 56 and 52 leading coefficient -21739835/4630883122
+second check, degree 23 leading coefficient 1141370204526865782133/3966678595410272784488 mod 5 1
+verified the two-residue identity numerically for b=5..11
+top determinant coefficient 2404420635 valuation at 5 1
+saturated constant matrix 26026 -83731 3863 6049
+first coefficient matrix mod 5 [[4, 1, 2, 3], [0, 3, 4, 3], [0, 0, 1, 4], [4, 4, 2, 4]]
+first four rotations, determinants mod 97 [31, 33, 88, 81]
+successive rank determinants mod 97 31 43 95 7 41 29 8 63 69 96 48 39 46 79 18 49 21 78 49 66 43 61 27 13 48 59 46 69 86 25 89 55 10 69 4 32 33 88 50 30 5 31 62 73 93 55 87 8 45 41 1 13 75 49 69 19 79 8 63 4 64 4 25 60 48 45 22 10 86 8 45 67 77 83 13 24 79 67 44 63
+direct polynomial systems checked at depths 1..5 mod 5,7,13,97
+b 5 doubled peak 2 at 209 passes saturated row
+b 6 doubled peak 2 at 299 passes saturated row
+b 7 doubled peak 4 at 665 passes saturated row
+b 8 doubled peak 4 at 1445 passes saturated row
+b 9 doubled peak 4 at 3067 passes saturated row
+b 10 doubled peak 5 at 5692 passes saturated row
+b 11 doubled peak 5 at 11704 passes saturated row
+b 12 doubled peak 6 at 21177 passes saturated row

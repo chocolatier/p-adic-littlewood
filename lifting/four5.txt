@@ -1,0 +1,21 @@
+shift 24395 degree 956 rows 969 full rank 957 common checks 12
+on-grid projected rows 8 zero columns mod 5 [85, 261, 517] no primitive relations of weight <=2 mod 25
+off-grid projected rows 9 zero columns mod 5 [] no primitive relations of weight <=2 mod 25
+template [2, -2, 1, -4] raw [(53, 5), (309, 6), (565, -13), (693, 5)] gcd(d,D(5))=4 max v5(C) 277
+template [-1, 6, 2, 7] raw [(309, -13), (437, -5), (565, 19), (821, 5)] gcd(d,D(5))=4 max v5(C) 308
+carry support 5 mod 25 verified [(1, 20), (29, 11), (86, 5), (705, 2), (839, 9)]
+raw mod 5: [0, 0, 11, 3315, 868928] (weights 0 to 4)
+raw mod 25: [0, 0, 0, 22, 16260] (weights 0 to 4)
+raw mod 125: [0, 0, 0, 0, 734] (weights 0 to 4)
+raw mod 625: [0, 0, 0, 0, 51] (weights 0 to 4)
+raw mod 3125: [0, 0, 0, 0, 13] (weights 0 to 4)
+raw mod 15625: [0, 0, 0, 0, 3] (weights 0 to 4)
+  [(53, 6220), (309, 1214), (565, 2578), (693, 6220)]
+  [(245, 13780), (565, 10557), (629, 10504), (725, 12659)]
+  [(309, 10469), (437, 12440), (565, 2728), (821, 3185)]
+raw mod 78125: [0, 0, 0, 0, 2] (weights 0 to 4)
+  [(53, 53095), (309, 32464), (565, 33828), (693, 53095)]
+  [(309, 10469), (437, 28065), (565, 2728), (821, 50060)]
+carry mod 5: [0, 0, 11, 3315, 868928] (weights 0 to 4)
+carry mod 25: [0, 0, 0, 0, 0] (weights 0 to 4)
+Final supports and ranks agree with both exact templates.

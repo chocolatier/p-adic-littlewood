@@ -1,0 +1,39 @@
+All 64 determinants negative. Range [-1791/200, -21/8].
+All 32 cancellation determinants negative. Range [-1791/200, -21/8].
+Original signed shift mod 37: 48 one-level and 1024 two-level systems have full column rank.
+Inactive roots mod 37: 96 one-level and 1024 two-level systems have full column rank.
+Exact eigenvector: 152 transition comparisons, 41 equalities, all 17 minima attained.
+Depth    0AA  0AB  0BB  0CC  0CD  0DD  1AC  1AD  1BC  1BD  1CC  1CD  1DD 1AD* 0DD* 1DD* 1CD*
+    2      0    2    4    2    3    4    1    2    3    4    2    3    4    2    4    4    3
+    3      0    4    4    4    3    4    2    4    3    4    4    3    4    4    6    6    4
+    4      0    6    6    5    5    6    4    4    5    6    5    5    6    6    7    7    6
+    5      0    7   10    8    9   10    6    6    9   10    8    9   10    7   11   11    9
+    6      0   11   16   12   14   16    7   10   14   16   12   14   16   11   18   18   14
+    7      0   18   24   20   19   24   11   16   19   24   20   19   24   18   28   28   22
+    8      0   28   38   30   30   38   18   24   30   38   30   30   38   28   43   43   35
+    9      0   43   60   48   48   60   28   38   48   60   48   48   60   43   68   68   54
+   10      0   68   96   76   76   96   43   60   76   96   76   76   96   68  108  108   86
+q     first H_q   active A_(q+7)    J   max terms   exponent divisor
+0             6               11    32           5                 65
+1             8               18    64           7                129
+2            12               28   128          11                257
+3            17               43   256          16                513
+4            27               68   512          26               1025
+5            42              108  1024          41               2049
+6            66              172  2048          65               4097
+7           103              271  4096         102               8193
+8           164              425  8192         163              16385
+With cancellation and endpoint charges
+q   0BB  0AB  terms H_q   early terms    J   max r   exponent divisor
+0     4    2          6            14    32       5                 65
+1     5    4          9            22    64       8                129
+2     8    6         14            36   128      13                257
+3    12    8         20            56   256      19                513
+4    20   14         34            86   512      33               1025
+5    32   22         54           136  1024      53               2049
+6    48   36         84           216  2048      83               4097
+7    80   56        136           344  4096     135               8193
+8   128   86        214           542  8192     213              16385
+Ordered audit: 42 masks, all 256 bottom layers, depths 2 through 40, endpoint terms=False.
+Ordered audit: 42 masks, all 256 bottom layers, depths 2 through 15, endpoint terms=True.
+Approximate exponents: lambda=1.577586722001, alpha=1.520405404531, beta=0.396761567882.

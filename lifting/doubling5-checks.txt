@@ -1,0 +1,5 @@
+b 9 literal block and suffix checks, all four matrix entries at k=1,18,64,65,300
+b 10 literal block and suffix checks, all four matrix entries at k=1,18,64,65,300
+b 11 literal block and suffix checks, all four matrix entries at k=1,18,64,65,300
+b 12 literal block and suffix checks, all four matrix entries at k=1,18,64,65,300
+15 aligned logs, all counts, cutoffs and endpoint residues passed

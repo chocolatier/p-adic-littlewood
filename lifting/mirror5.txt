@@ -1,0 +1,51 @@
+B 32 u -3
+rotated length 180 valuation counts {0: 154, 1: 20, 2: 3, 3: 2, 10: 1}
+rotated index 87 next 1 reversed index 92 gcd 1 reversed denominator digits 71
+q digits 58 sign of R -1 R/5^h mod 5 1 rotated inverse 2.224371870
+raw length 180 match counts {0: 145, 1: 25, 2: 7, 3: 2, 10: 1}
+raw parent index 87 next 1 nearby [1, 4, 1, 3] [1, 24, 53, 1]
+base 5, first mismatch on left, -C/L 40040231103 -p/q 00040231103
+raw quotient path [1, 10, 55, 277, 1388, 6942, 34714, 173572, 867864, 4339327, 21696637]
+final reduced index 79 next 21696637 floor 21696637
+t 7 shift 121 real parent shift 131 d digits 193 error window 202 gain 10 real inverse floor 21696637
+converse cut -2 reverse denominator digits 70 valuation 9
+two residue words 3240341 0002131 from digit 277
+real quotient path [1, 10, 55, 277, 1388, 6942, 34714, 173572, 867864, 4339327, 21696637]
+unequal path positions []
+common central digit 21696637 real right flank interval width in scaled units 2
+reduced left / real right common 38 first different 1 3 start [4, 1, 1, 1, 1, 18, 1, 6, 43, 3]
+reduced right / real left common 16 first different 2 3 start [5, 4, 1, 24, 1, 1, 3, 1, 2, 10]
+B 8192 u 3788
+rotated length 44377 valuation counts {0: 36967, 1: 5905, 2: 1206, 3: 232, 4: 47, 5: 18, 7: 1, 12: 1}
+rotated index 20572 next 1 reversed index 23804 gcd 1 reversed denominator digits 17416
+q digits 15349 sign of R 1 R/5^h mod 5 4 rotated inverse 2.013983510
+raw length 49423 match counts {0: 41283, 1: 6519, 2: 1303, 3: 245, 4: 56, 5: 15, 7: 1, 12: 1}
+raw parent index 20572 next 1 nearby [4, 3, 1, 1] [2, 4, 5, 11]
+base 5, first mismatch on left, -C/L 3044443413443 -p/q 4044443413443
+raw quotient path [1, 9, 50, 250, 1258, 6293, 31467, 157341, 786711, 3933560, 19667807, 98339038, 491695192]
+final reduced index 21012 next 491695192 floor 491695192
+t 3800 shift 28968 real parent shift 28980 d digits 53969 error window 53980 gain 12 real inverse floor 491695192
+converse cut 3789 reverse denominator digits 17415 valuation 11
+two residue words 240422331401 210410334331 from digit 1
+real quotient path [1, 9, 50, 250, 1258, 6293, 31467, 157341, 786711, 3933560, 19667807, 98339038, 491695192]
+unequal path positions []
+common central digit 491695192 real right flank interval width in scaled units 2
+reduced left / real right common 7219 first different 2 3 start [5, 1, 1, 5, 3, 1, 2, 1, 37, 1]
+reduced right / real left common 9556 first different 10 2 start [1, 2, 1, 8, 3, 1, 3, 3, 1, 6]
+B 131072 u 69043
+rotated length 711339 valuation counts {0: 592844, 1: 94599, 2: 19079, 3: 3835, 4: 786, 5: 154, 6: 33, 7: 5, 8: 2, 9: 1, 16: 1}
+rotated index 281396 next 8 reversed index 429942 gcd 1 reversed denominator digits 316935
+q digits 207347 sign of R 1 R/5^h mod 5 1 rotated inverse 8.155289061
+raw length 804947 match counts {0: 670757, 1: 107265, 2: 21491, 3: 4324, 4: 877, 5: 187, 6: 37, 7: 5, 8: 3, 16: 1}
+raw parent index 281396 next 8 nearby [1, 7, 2, 48] [7, 2, 2, 1]
+base 5, first mismatch on left, -C/L 04023412113204132 -p/q 14023412113204132
+raw quotient path [8, 40, 203, 1018, 5096, 25484, 127426, 637131, 3185659, 15928298, 79641494, 398207473, 1991037367, 9955186842, 49775934213, 248879671068, 1244398355341]
+final reduced index 281112 next 1244398355341 floor 1244398355342
+t 69059 shift 455229 real parent shift 455245 d digits 910263 error window 910280 gain 16 real inverse floor 1244398355342
+converse cut 69044 reverse denominator digits 316934 valuation 15
+two residue words 0022421402103030 0314040032224301 from digit 8
+real quotient path [8, 40, 203, 1018, 5096, 25484, 127426, 637131, 3185659, 15928298, 79641494, 398207473, 1991037367, 9955186842, 49775934213, 248879671068, 1244398355341]
+unequal path positions []
+common central digit 1244398355341 real right flank interval width in scaled units 2
+reduced left / real right common 56633 first different 2 50 start [1, 16, 26, 9, 1, 4, 2, 1, 6, 5]
+reduced right / real left common 210301 first different 1 2 start [1, 4, 2, 2, 8, 3, 2, 5, 1, 14]

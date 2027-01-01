@@ -1,0 +1,20 @@
+real limits 288 M range 2635396757 4497727721
+M mod 73 [25, 38, 70, 11, 59, 37, 54, 12, 49, 15, 34, 4, 67, 23, 27, 47, 53, 32]
+direct inverse k 8 M 3560095415 5-adic precision 64
+direct inverse k 9 M 3299588285 5-adic precision 128
+direct inverse k 10 M 3557224443 5-adic precision 128
+direct inverse k 11 M 3837582417 5-adic precision 128
+direct inverse k 12 M 4469817215 5-adic precision 128
+direct inverse k 13 M 3136827557 5-adic precision 128
+direct inverse k 14 M 3561155331 5-adic precision 128
+weighted coefficient identity and local stabilization through m=13
+precision 2 dense m 12 inverse k 10
+precision 3 dense m 20 inverse k 4330
+precision 4 dense m 60 inverse k 25930
+precision 5 dense m 110 inverse k 133930
+precision 8 dense m 21610 inverse k 18313930
+precision 12 dense m 3709110 inverse k 9468313930
+precision 16 dense m 9339646610 inverse k 7307905813930
+precision 32 dense m 210572687875550584110 inverse k 1215822440538557905813930
+precision 64 dense m 35900221053815629784001248051134835999802860 inverse k 11155817421812858355017030126792345198530813930
+All checks passed.

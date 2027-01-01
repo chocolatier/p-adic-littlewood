@@ -1,0 +1,19 @@
+PadicLittlewood.Audit.zero_of_middle_scores (x : ℝ)
+  (hits :
+    ∀ (k : ℕ),
+      ∃ B v s d,
+        2 * k ≤ B ∧ k ≤ v ∧ 3 * B ≤ s ∧ 0 < d ∧ PadicLittlewood.score 5 x (5 ^ s * d) < 4 * 5⁻¹ ^ min v (B / 2)) :
+  PadicLittlewood.lowerLimit 5 x = 0
+'PadicLittlewood.Audit.zero_of_middle_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+PadicLittlewood.LaiFive.point_bound_of_center (k s d c r : ℕ)
+  (hr : |↑d * ↑(PadicLittlewood.LaiFive.pack k s) - 5 ^ 2 ^ k * ↑c| ≤ ↑r) :
+  PadicLittlewood.score 5 (PadicLittlewood.LaiFive.X 0) (5 ^ s * d) ≤ ↑d * (↑r + ↑d) / 5 ^ 2 ^ k
+'PadicLittlewood.LaiFive.point_bound_of_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+PadicLittlewood.LaiFive.certificate_of_pack (k s d B r : ℕ) (hb : 0 < B) (hd : 0 < d)
+  (bound : B * d * (r + d) < 5 ^ 2 ^ k)
+  (point :
+    ∀ (t : ℕ),
+      PadicLittlewood.LaiFive.pack k t = PadicLittlewood.LaiFive.pack k s →
+        PadicLittlewood.score 5 (PadicLittlewood.LaiFive.X 0) (5 ^ t * d) ≤ ↑d * (↑r + ↑d) / 5 ^ 2 ^ k) :
+  PadicLittlewood.lowerLimit 5 (PadicLittlewood.LaiFive.X 0) < 1 / ↑B
+'PadicLittlewood.LaiFive.certificate_of_pack' depends on axioms: [propext, Classical.choice, Quot.sound]

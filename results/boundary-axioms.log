@@ -1,0 +1,5 @@
+'exits_swap_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+PadicLittlewood.TrackThree.Returns.exits_le.{u_1} {α : Type u_1} {S T : Set α} {a : α → α} [Finite α] (hst : S ⊆ T)
+  (ha : Function.Injective a) (hA : Set.MapsTo a S T) : (exits S a).ncard ≤ T.ncard - S.ncard
+'PadicLittlewood.TrackThree.Returns.exits_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PadicLittlewood.TrackThree.Returns.boundary_growth' depends on axioms: [propext, Classical.choice, Quot.sound]

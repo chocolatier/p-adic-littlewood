@@ -1,0 +1,6 @@
+order 2: 84 trace/residue tests, 28 equal-length cases, 16 possible unequal cancellations.
+order 3: 456 trace/residue tests, 120 equal-length cases, 96 possible unequal cancellations.
+order 5: 1856 trace/residue tests, 320 equal-length cases, 0 possible unequal cancellations.
+All possible unequal cancellations have order(Y) = q in {2,3}, commutator trace 1,
+one run q times the other, and smaller run prime to q.
+For u=v=1 mod 30 and w=3v all six exceptional trace classes are nonperiodic.

@@ -1,0 +1,26 @@
+Finite witnesses: 240 stripping branches: 223 17 largest bit length: 15329
+Default and high starting-depth examples passed
+Direct matrix checks of values and first derivatives: 280
+Modular trace updates against direct substitution products: 240
+Palindromic midpoint identities and ternary return example passed
+Transpose-pair alternation: 127 half-words over six levels
+Rotations and powers: 1776 root checks, 420 direct A4 Jacobian comparisons away from the order-3 exclusion
+Affine Jacobian table for a(ab)^n baabbab checked on two periods
+Three-variable trace polynomials against integer products: 100
+p=5, half lengths 1..13, one-digit codings from 1..4
+8191 words, 8127 pass independently of coding
+64 remaining words, 384 unordered tests
+  PASS using residues modulo 5^1: 274
+  PASS using residues modulo 5^2: 72
+  PASS using residues modulo 5^3: 10
+  PASS using residues modulo 5^4: 10
+  PASS using residues modulo 5^5: 8
+  PASS using residues modulo 5^6: 4
+  PASS using residues modulo 5^7: 4
+  PASS using residues modulo 5^9: 2
+Inconclusive: 0
+p=5, half lengths 1..13, one-digit codings from 1..4
+8191 words, 8163 pass independently of coding
+28 remaining words, 168 unordered tests
+  PASS using residues modulo 5^1: 168
+Inconclusive: 0

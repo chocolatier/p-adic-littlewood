@@ -1,0 +1,2 @@
+'PadicLittlewood.Lifting.compare_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PadicLittlewood.Lifting.divisor_gain' depends on axioms: [propext, Classical.choice, Quot.sound]

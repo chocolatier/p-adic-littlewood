@@ -1,0 +1,4 @@
+'bound_2_21_binary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ bound_2_21_binary._native.native_decide.ax_1_1]

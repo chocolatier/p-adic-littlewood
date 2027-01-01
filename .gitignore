@@ -1,0 +1,5 @@
+/.lake/
+/.work/
+/certificates/*.bin
+__pycache__/
+*.pyc

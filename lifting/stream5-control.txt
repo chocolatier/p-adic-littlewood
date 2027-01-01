@@ -1,0 +1,2 @@
+exact quotients checked 1168824 at 1122 cuts
+hit tuples checked 88147

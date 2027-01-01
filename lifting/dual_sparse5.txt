@@ -1,0 +1,9 @@
+Fourier lists checked 4824
+coarse polynomial evaluations checked 75
+finite F5 rank checks 374
+Ordered audit: 42 masks, all 256 bottom layers, depths 2 through 17, endpoint terms=False.
+Ordered audit: 42 masks, all 256 bottom layers, depths 2 through 17, endpoint terms=True.
+ell 3 q 6 first/early 84 216 max degree 6144 terms <= 83
+ell 2 q 8 first/early 214 542 max degree 8192 terms <= 213
+ell 1 q 10 first/early 520 1338 max degree 8192 terms <= 519
+All checks passed.
